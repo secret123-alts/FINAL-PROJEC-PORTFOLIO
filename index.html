@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Tanie's Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#music">Music</a>
+    <a href="#education">Education</a>
+    <a href="#awards">Awards</a>
+    <a href="#dislikes">Dislikes</a>
+    <a href="#goals">Goals</a>
+    <a href="#quotes">Quotes</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+
+    <button onclick="toggleMode()">Dark Mode</button>
+</nav>
+
+<section id="home" class="home">
+    <img src="pic2.jpg" alt="Roxanne">
+
+    <div class="home-text">
+        <h1>Hello!</h1>
+
+        <p>
+            I am <b>Roxanne J. Rendon</b>.<br>
+            Welcome to my Student Portfolio Website.
+        </p>
+
+        <p id="dateTime"></p>
+
+        <a href="#about" class="btn">Know More About Me?</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="title">About Me</h2>
+
+    <div class="card">
+        <p>
+            Hello! I am Roxanne J. Rendon, a BSIT student from
+            Agusan Del Sur State University. I enjoy learning
+            technology, web design, and programming.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="title">My Skills</h2>
+
+    <div class="card">
+        Communication Skills<br>
+        Listening Skills<br>
+        Problem Solving<br>
+        Time Management<br>
+    </div>
+</section>
+
+<section id="hobbies">
+    <h2 class="title">My Hobbies</h2>
+
+    <div class="card">
+        Listening to Music<br>
+        Watching Movies<br>
+        Playing Games<br>
+        Reading Stories<br>
+        Traveling
+    </div>
+</section>
+
+<section id="music">
+    <h2 class="title"> My Top 3 favorite Music</h2>
+
+    <div class="card">
+        Anyone - Justin Bieber<br>
+        Red - Taylor Swift<br>
+        18 - One Direction<br>
+        
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="title">Education</h2>
+
+    <div class="card">
+        Elementary - Sta Maria Elementary School<br><br>
+
+        High School - Sta Irene National High School<br><br>
+
+        College - Agusan Del Sur State University
+    </div>
+</section>
+
+<section id="awards">
+    <h2 class="title">Awards & Achievements</h2>
+
+    <div class="card">
+        Academic Achiever<br>
+        Loyal Student Award<br>
+        Certificate of Recognition
+    </div>
+</section>
+
+<section id="dislikes">
+    <h2 class="title">Things I Don't Like</h2>
+
+    <div class="card">
+        Dishonesty<br>
+        Negativity<br>
+        Laziness<br>
+        Bullying
+    </div>
+</section>
+
+<section id="goals">
+    <h2 class="title">My Goals</h2>
+
+    <div class="card">
+        Finish College<br>
+        Become Successful<br>
+        Help My Family<br>
+        Achieve My Dreams
+    </div>
+</section>
+
+<section id="quotes">
+    <h2 class="title">Favorite Quotes</h2>
+
+    <div class="card">
+        "Trust God's Timing."<br><br>
+
+        "Believe you can and you're halfway there."<br><br>
+
+        "Dare to dream because you have it in you."
+    </div>
+</section>
+
+<section id="Gallery">
+    <h2 class="title">Gallery</h2>
+
+    <section id="memories">
+
+<h2 class="title">My Memories</h2>
+
+<div class="gallery">
+    <img src="pic1.jpg" alt="Memory 1">
+    <img src="pic3.jpg" alt="Memory 2">
+    <img src="pic4.jpg" alt="Memory 3">
+</div>
+
+</section>
+
+    <section id="gallery">
+
+<h2 class="title">Photo Gallery</h2>
+
+<div class="gallery">
+    <img src="pic6.jpg">
+    <img src="pic7.jpg">
+    <img src="pic8.jpg">
+</div>
+
+</section>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="card">
+        <h2>Contact Me</h2>
+
+        <p>Facebook: Roxanne Rendon</p>
+        <p>Instagram: @its_suns3tvq</p>
+        <p>Email: rendon@gmail.com</p>
+
+        <form onsubmit="return validateForm()">
+            <input type="text" id="name" placeholder="Your Name">
+            <input type="email" id="email" placeholder="Your Email">
+            <textarea id="message" placeholder="Message"></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    © 2026 Roxanne Portfolio
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
